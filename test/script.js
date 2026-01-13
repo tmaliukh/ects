@@ -1,3 +1,2 @@
-// @ts-ignore
-import ECTS from 'ects-taras-maliukh';
+const ECTS = require('../index.js');
 console.log('🚀 ~ ECTS:', ECTS);
