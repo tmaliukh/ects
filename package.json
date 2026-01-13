@@ -1,0 +1,15 @@
+{
+  "name": "ects-taras-maliukh",
+  "version": "1.0.0",
+  "description": "Converts scores from the 100-point grading system to the ECTS format",
+  "keywords": [
+    "ects"
+  ],
+  "license": "ISC",
+  "author": "Taras Maliukh",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
